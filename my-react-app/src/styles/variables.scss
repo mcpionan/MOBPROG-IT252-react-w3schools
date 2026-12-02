@@ -1,0 +1,26 @@
+$dark-bg: rgb(4, 38, 49);
+$teal: rgb(75, 114, 115);
+$navy: rgb(4, 20, 32);
+$light: rgb(207, 214, 214);
+$accent: rgb(134, 185, 177);
+$mobile-breakpoint: 700px;
+
+.legacy-badge {
+  background-color: $teal;
+  color: $light;
+  padding: 0.6rem 1rem;
+  margin: 0.8rem 30px;
+  border-radius: 10px;
+  border-left: 6px solid $accent;
+  box-shadow: 0 4px 8px $navy;
+  text-align: center;
+
+  p {
+    margin: 0;
+  }
+
+  @media (max-width: $mobile-breakpoint) {
+    margin: 0.8rem 10px;
+    font-size: 14px;
+  }
+}
