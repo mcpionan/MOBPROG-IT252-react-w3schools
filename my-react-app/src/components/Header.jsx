@@ -18,7 +18,7 @@ const Header = ({ name }) => {
         onClick={() => dispatch({ type: 'TOGGLE_THEME' })}
         aria-label="Toggle dark and light mode"
       >
-        {state.darkMode ? '☀️ Light Mode' : '🌙 Dark Mode'}
+        {state.darkMode ? '☼ Light Mode' : '☾ Dark Mode'}
       </button>
     </header>
   );
