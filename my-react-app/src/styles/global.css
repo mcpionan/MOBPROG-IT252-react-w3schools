@@ -4,8 +4,10 @@
 
 body {
   margin: 0;
-  background-color: rgb(4, 38, 49);
+  background-color: var(--bg);
+  color: var(--text);
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: background-color 0.3s, color 0.3s;
 }
 
 main {
@@ -17,24 +19,26 @@ main {
 }
 
 .banner {
-  color: rgb(207, 214, 214);
+  color: var(--text);
+  opacity: 0.8;
   overflow: hidden;
   white-space: nowrap;
 }
 
-/* Home (profile card) */
+/* Home */
 .profile-card {
-  background-color: rgb(207, 214, 214);
+  background-color: var(--card-bg);
+  color: var(--card-text);
   width: 500px;
   max-width: 100%;
   padding: 20px;
   border-radius: 15px;
-  box-shadow: 0 4px 8px rgb(4, 20, 32);
-  border: 1px solid rgb(4, 20, 32);
+  box-shadow: 0 4px 8px rgba(24, 42, 112, 0.35);
+  border: 2px solid var(--border);
 }
 
 .profile-header {
-  color: rgb(4, 20, 32);
+  color: var(--card-title);
   text-align: center;
   font-size: 20px;
   margin: 0 0 20px;
@@ -42,7 +46,7 @@ main {
 
 .profile-footer {
   text-align: center;
-  color: rgb(4, 20, 32);
+  color: var(--card-text);
   margin-top: 20px;
 }
 
@@ -52,13 +56,13 @@ main {
 
 .profile-card a p {
   text-align: center;
-  color: rgb(4, 20, 32);
+  color: var(--card-text);
   font-weight: bold;
   transition: color 0.3s;
 }
 
 .profile-card a p:hover {
-  color: rgb(134, 185, 177);
+  color: var(--hover);
 }
 
 .icon {
@@ -67,6 +71,9 @@ main {
   display: block;
   margin-left: auto;
   margin-right: auto;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid var(--border);
 }
 
 /* About */
@@ -84,14 +91,13 @@ main {
 }
 
 .about-title {
-  color: rgb(134, 185, 177);
-  font-size: 15px;
+  color: var(--text);
+  font-size: 20px;
   margin: 0;
 }
 
-.about-left p,
-.skill-box p {
-  color: rgb(207, 214, 214);
+.about-left p {
+  color: var(--text);
   font-size: 20px;
   margin: 10px 0;
   word-spacing: 4px;
@@ -101,6 +107,8 @@ main {
   width: 336px;
   height: 346px;
   object-fit: cover;
+  border-radius: 15px;
+  border: 3px solid var(--border);
 }
 
 .right-column {
@@ -112,20 +120,25 @@ main {
 .skill-box {
   width: 500px;
   min-height: 210px;
-  padding: 10px;
+  padding: 10px 15px;
   border-radius: 15px;
-  box-shadow: 0 4px 8px rgb(4, 20, 32);
-  background-color: rgb(75, 114, 115);
+  box-shadow: 0 4px 8px rgba(24, 42, 112, 0.35);
+  background-color: var(--card-bg);
+  color: var(--card-text);
+  border: 2px solid var(--border);
 }
 
 .skill-box h1 {
   margin-top: 0;
-  color: rgb(207, 214, 214);
-  font-size: 13px;
+  color: var(--card-title);
+  font-size: 20px;
 }
 
 .skill-box p {
+  color: var(--card-text);
   font-size: 15px;
+  margin: 10px 0;
+  word-spacing: 4px;
 }
 
 /* Contact */
@@ -141,26 +154,30 @@ main {
   width: 436px;
   height: 433px;
   object-fit: cover;
+  border-radius: 15px;
+  border: 3px solid var(--border);
 }
 
 .contact-section {
   width: 400px;
   min-height: 210px;
-  padding: 10px;
+  padding: 10px 15px;
   border-radius: 15px;
-  box-shadow: 0 4px 8px rgb(4, 20, 32);
-  background-color: rgb(75, 114, 115);
+  box-shadow: 0 4px 8px rgba(24, 42, 112, 0.35);
+  background-color: var(--card-bg);
+  color: var(--card-text);
+  border: 2px solid var(--border);
 }
 
 .contact-title {
-  color: rgb(4, 20, 32);
+  color: var(--card-title);
   font-size: 30px;
   font-weight: bold;
   margin: 0;
 }
 
 .contact-section p {
-  color: rgb(207, 214, 214);
+  color: var(--card-text);
 }
 
 /* Projects */
