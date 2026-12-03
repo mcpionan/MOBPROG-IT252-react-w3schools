@@ -1,4 +1,4 @@
-import ProjectItem from '../components/ProjectItem';
+import ProjectCard from '../components/ProjectCard';
 
 const projects = [
   {
@@ -7,6 +7,7 @@ const projects = [
     description: 'Laboratory work under MOBPROG.',
     status: 'Ongoing',
     course: 'MOBPROG',
+    tech: ['React', 'Vite', 'React Router', 'Sass'],
   },
   {
     id: 2,
@@ -25,7 +26,7 @@ const Projects = () => {
 
       <div className="projects-list">
         {projects.map((project) => (
-          <ProjectItem key={project.id} {...project} />
+          <ProjectCard key={project.id} {...project} />
         ))}
       </div>
     </div>

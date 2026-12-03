@@ -1,8 +1,10 @@
 import { useState } from 'react';
-import styles from './ProjectItem.module.css';
+import Modal from './Modal';
+import styles from './ProjectCard.module.css';
 
-const ProjectItem = ({ title, description, status, course, tech = [] }) => {
-  const [showDetails, setShowDetails] = useState(false);
+const ProjectCard = ({ title, description, status, course, tech = [] }) => {
+  // useState: is the popup open?
+  const [isOpen, setIsOpen] = useState(false);
 
   const isCompleted = status === 'Completed';
 
@@ -17,12 +19,6 @@ const ProjectItem = ({ title, description, status, course, tech = [] }) => {
 
         <h2 className={styles.title}>{title}</h2>
         <p className={styles.description}>{description}</p>
-
-        {showDetails && (
-          <p className={styles.details}>
-            Course: {course} • Status: {status}
-          </p>
-        )}
       </div>
 
       {/* Right side */}
@@ -37,12 +33,23 @@ const ProjectItem = ({ title, description, status, course, tech = [] }) => {
           </div>
         )}
 
-        <button className={styles.button} onClick={() => setShowDetails((prev) => !prev)}>
-          {showDetails ? 'Hide Details' : 'View Details'}
+        <button className={styles.button} onClick={() => setIsOpen(true)}>
+          View Details
         </button>
       </div>
+
+      {/* Popup */}
+      <Modal
+        isOpen={isOpen}
+        onClose={() => setIsOpen(false)}
+        title={title}
+        description={description}
+        status={status}
+        course={course}
+        tech={tech}
+      />
     </article>
   );
 };
 
-export default ProjectItem;
+export default ProjectCard;

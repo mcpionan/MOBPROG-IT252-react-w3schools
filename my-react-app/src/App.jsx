@@ -1,4 +1,3 @@
-import { useState, useEffect } from 'react';
 import { Routes, Route } from 'react-router-dom';
 import Header from './components/Header';
 import Banner from './components/Banner';
@@ -9,17 +8,9 @@ import Contact from './pages/Contact';
 import Projects from './pages/Projects';
 
 const App = () => {
-  const [darkMode, setDarkMode] = useState(false);
-
-  useEffect(() => {
-    document.documentElement.setAttribute('data-theme', darkMode ? 'dark' : 'light');
-  }, [darkMode]);
-
-  const toggleTheme = () => setDarkMode((prev) => !prev);
-
   return (
     <>
-      <Header name="Ma. Isabel C. Pionan" darkMode={darkMode} onToggle={toggleTheme} />
+      <Header name="Ma. Isabel C. Pionan" />
       <LegacyBadge />
       <Banner />
 
