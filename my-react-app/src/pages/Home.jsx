@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 const links = [
   { id: 1, to: '/about', img: '/img/cat-icon-1.jpg', alt: 'Cat', label: 'About Me!' },
   { id: 2, to: '/contact', img: '/img/cat-icon-2.jpg', alt: 'Pajama Cat', label: 'Contact Me!' },
+  { id: 3, to: '/projects', label: 'Projects!' },
 ];
 
 const Home = () => {
@@ -13,7 +14,7 @@ const Home = () => {
       <nav>
         {links.map(({ id, to, img, alt, label }) => (
           <Link key={id} to={to}>
-            <img src={img} className="icon" alt={alt} />
+            {img && <img src={img} className="icon" alt={alt} />}
             <p>{label}</p>
           </Link>
         ))}
