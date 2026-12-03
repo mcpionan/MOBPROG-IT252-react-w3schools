@@ -7,7 +7,6 @@ const projects = [
     description: 'Laboratory work under MOBPROG.',
     status: 'Ongoing',
     course: 'MOBPROG',
-    tech: ['React', 'Vite', 'React Router', 'Sass'],
   },
   {
     id: 2,

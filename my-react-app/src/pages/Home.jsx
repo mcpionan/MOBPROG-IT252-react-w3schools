@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 const links = [
   { id: 1, to: '/about', img: '/img/cat-icon-1.jpg', alt: 'Cat', label: 'About Me!' },
   { id: 2, to: '/contact', img: '/img/cat-icon-2.jpg', alt: 'Pajama Cat', label: 'Contact Me!' },
-  { id: 3, to: '/projects', label: 'Projects!' },
+  { id: 3, to: '/projects', img: '/img/cat-icon-3.jpg', alt: 'Projects Cat', label: 'Projects' },
 ];
 
 const Home = () => {

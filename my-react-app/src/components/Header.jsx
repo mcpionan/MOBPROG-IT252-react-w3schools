@@ -14,7 +14,7 @@ const Header = ({ name, darkMode, onToggle }) => {
         onClick={onToggle}
         aria-label="Toggle dark and light mode"
       >
-        {darkMode ? '☀️ Light Mode' : '🌙 Dark Mode'}
+        {darkMode ? '☼ Light Mode' : '☾ Dark Mode'}
       </button>
     </header>
   );

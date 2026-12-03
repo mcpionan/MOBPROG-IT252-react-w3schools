@@ -180,6 +180,10 @@ main {
   color: var(--card-text);
 }
 
+.contact-section a {
+  color: var(--card-title);
+}
+
 /* Projects */
 .projects-page {
   width: 100%;

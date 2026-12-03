@@ -21,7 +21,7 @@ const About = () => {
       </section>
 
       {/* Center image */}
-      <img className="about-img" src="/img/strawberry-cat.jpg" alt="Strawberry Cat" />
+      <img className="about-img" src="/img/personal-pic.jpg" alt="Self Photo" />
 
       {/* Right */}
       <div className="right-column">
